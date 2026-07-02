@@ -1,0 +1,8 @@
+######c Relative Paths #####
+fileHandlers\files\apps.csv
+fileHandlers\files\data.json
+fileHandlers\files\hello.txt
+
+
+#######c Absolute Paths ######
+fileHandlers\files\myMusic.mp3
